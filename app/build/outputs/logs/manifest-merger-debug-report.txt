@@ -1,0 +1,385 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:2:1-41:12
+INJECTED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:2:1-41:12
+INJECTED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:2:1-41:12
+INJECTED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:2:1-41:12
+MERGED from [androidx.navigation:navigation-common:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/25c494ec03d4aa92ea2d21e6809040ad/transformed/navigation-common-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/9116b77b3a6c13a185a7ee103969b000/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e43f1e460b025277bd1b9d4569e14308/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/de6a3766cc4b22f34a1eff0a486e4ee4/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/5d4a2207de5f237d7b2103020e829e69/transformed/jetified-navigation-compose-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.9.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/d6680f1e5f5b324f818441961bdc8681/transformed/jetified-activity-1.9.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/01b0e7d608ca606908b86d3be01c4ad7/transformed/jetified-activity-ktx-1.9.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/30d9224a4e1bfb0b6d1e4caddc5e139d/transformed/jetified-material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/a33555a5213c6a78f84eeacf136396a6/transformed/jetified-material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/50a2d4427c8d81247e9630fc9864131d/transformed/jetified-material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/40b62f872800ffe83fd30e2b472aa3f0/transformed/jetified-material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/9a5dcebf4f6f1593cd6c255de631c085/transformed/jetified-foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4702f28cd3bffd7761665009995ac3d4/transformed/jetified-foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/db801d1eb42a1054d19621d5c451a5f8/transformed/jetified-animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/bf60c36c57c1db6cffa3d2bd294599a2/transformed/jetified-animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/ff1cd9b9566eeb830a35ee10a57a6533/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/309dc7f240d5b4190a05bac7da18e1fe/transformed/jetified-ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/cdd1acea6595c86f2e0809c03afdd530/transformed/jetified-ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/18851dd38d2dbfb00023e5ac57603dca/transformed/jetified-ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/45de00b1e545db778209b57c77355867/transformed/jetified-ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/6c177360d01426b6c51c1f712f3f3a62/transformed/jetified-ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4a9a656bd8167eb54a0f0c75d8aa9da8/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e80d5c92d369f8a2a3bb0b25e9ea0919/transformed/jetified-ui-test-manifest-1.6.7/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4e8b5e743144e0966391ec0ef87ccdf2/transformed/jetified-ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity-compose:1.9.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/79eb691136dde9a2b40ba4300044dff9/transformed/jetified-activity-compose-1.9.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/5a64f0f28ea8331b7aa6dc29396d509c/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/efb3d43abe45f01f5305e9b136453f34/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/fa9b9d3496fa2ca8d24b35e2ad71c4d3/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/c0adaad49eff6dbf8319a8e90f21b2cd/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/593dada498f061d64294a0e879d2ea4b/transformed/lifecycle-livedata-core-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/f38a75cb91acdcbff26ad622841f12ee/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/0c46079a74a0e2337a1bdf593d813759/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/166c87bcf77ed403d29a50f96cab0f08/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/f1c49fb878d2bd9fbd153621882b03f6/transformed/jetified-lifecycle-viewmodel-ktx-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/c971b109e5802e3ddb224070def4b9d7/transformed/jetified-lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/471ab261e3dda042b11aa311bc43e542/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/61a8ac0acd7ed9003ff2920fbed1864a/transformed/jetified-lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/6f5d3b4a3c2f3b4a84a2b1fe28a8859b/transformed/jetified-ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/55bba94f48df018518c3fba8072d8ea3/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/6684740212abd8f4aa2e2bb1edc27391/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/52d7353cef30eac9fce782a220ba5299/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/dde33ab2b35c73f0f93a962c3897b52a/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/397f9e976e7d8e1414f82fada3403d26/transformed/jetified-runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e91ceaeedc2af755ccb7ee3ff6f13af4/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/dc29816dbfdd314e0c0d29c8e1506fa6/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/3099ae341d5ad85977556910fb306462/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/5738e89a95df568366d59e0119d1c77f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/567e60e221e28cf6cc271365febb7455/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/0e25392850fbe85cfa0aa76a1f328f19/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+	package
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:3:5-52
+		INJECTED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.BLUETOOTH
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:5:5-68
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:5:22-65
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:6:5-74
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:6:22-71
+uses-permission#android.permission.BLUETOOTH_SCAN
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:7:5-8:58
+	android:usesPermissionFlags
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:8:9-55
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:7:22-70
+uses-permission#android.permission.BLUETOOTH_CONNECT
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:9:5-76
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:9:22-73
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:10:5-79
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:10:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:11:5-81
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:11:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:12:5-77
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:12:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:13:5-94
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:13:22-91
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:14:5-77
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:14:22-74
+uses-permission#android.permission.VIBRATE
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:15:5-66
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:15:22-63
+uses-feature#android.hardware.bluetooth_le
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:17:5-90
+	android:required
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:17:64-87
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:17:19-63
+application
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:19:5-39:19
+INJECTED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:19:5-39:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e80d5c92d369f8a2a3bb0b25e9ea0919/transformed/jetified-ui-test-manifest-1.6.7/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e80d5c92d369f8a2a3bb0b25e9ea0919/transformed/jetified-ui-test-manifest-1.6.7/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4e8b5e743144e0966391ec0ef87ccdf2/transformed/jetified-ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4e8b5e743144e0966391ec0ef87ccdf2/transformed/jetified-ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/fa9b9d3496fa2ca8d24b35e2ad71c4d3/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/fa9b9d3496fa2ca8d24b35e2ad71c4d3/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/c0adaad49eff6dbf8319a8e90f21b2cd/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/c0adaad49eff6dbf8319a8e90f21b2cd/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/3099ae341d5ad85977556910fb306462/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/3099ae341d5ad85977556910fb306462/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/5738e89a95df568366d59e0119d1c77f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/5738e89a95df568366d59e0119d1c77f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:22:9-35
+	android:label
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:21:9-41
+	android:allowBackup
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:20:9-35
+	android:theme
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:23:9-56
+activity#com.evgenijkafanov.temperaturemonitor.MainActivity
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:24:9-32:20
+	android:exported
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:26:13-36
+	android:theme
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:27:13-60
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:25:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:28:13-31:29
+action#android.intent.action.MAIN
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:29:17-69
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:29:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:30:17-77
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:30:27-74
+service#com.evgenijkafanov.temperaturemonitor.service.TemperatureService
+ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:34:9-38:63
+	android:enabled
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:36:13-35
+	android:exported
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:37:13-37
+	android:foregroundServiceType
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:38:13-60
+	android:name
+		ADDED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml:35:13-55
+uses-sdk
+INJECTED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml
+INJECTED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/25c494ec03d4aa92ea2d21e6809040ad/transformed/navigation-common-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/25c494ec03d4aa92ea2d21e6809040ad/transformed/navigation-common-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/9116b77b3a6c13a185a7ee103969b000/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/9116b77b3a6c13a185a7ee103969b000/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e43f1e460b025277bd1b9d4569e14308/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e43f1e460b025277bd1b9d4569e14308/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/de6a3766cc4b22f34a1eff0a486e4ee4/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/de6a3766cc4b22f34a1eff0a486e4ee4/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/5d4a2207de5f237d7b2103020e829e69/transformed/jetified-navigation-compose-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/5d4a2207de5f237d7b2103020e829e69/transformed/jetified-navigation-compose-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.9.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/d6680f1e5f5b324f818441961bdc8681/transformed/jetified-activity-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/d6680f1e5f5b324f818441961bdc8681/transformed/jetified-activity-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/01b0e7d608ca606908b86d3be01c4ad7/transformed/jetified-activity-ktx-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/01b0e7d608ca606908b86d3be01c4ad7/transformed/jetified-activity-ktx-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/30d9224a4e1bfb0b6d1e4caddc5e139d/transformed/jetified-material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/30d9224a4e1bfb0b6d1e4caddc5e139d/transformed/jetified-material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/a33555a5213c6a78f84eeacf136396a6/transformed/jetified-material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/a33555a5213c6a78f84eeacf136396a6/transformed/jetified-material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/50a2d4427c8d81247e9630fc9864131d/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/50a2d4427c8d81247e9630fc9864131d/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/40b62f872800ffe83fd30e2b472aa3f0/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/40b62f872800ffe83fd30e2b472aa3f0/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/9a5dcebf4f6f1593cd6c255de631c085/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/9a5dcebf4f6f1593cd6c255de631c085/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4702f28cd3bffd7761665009995ac3d4/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4702f28cd3bffd7761665009995ac3d4/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/db801d1eb42a1054d19621d5c451a5f8/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/db801d1eb42a1054d19621d5c451a5f8/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/bf60c36c57c1db6cffa3d2bd294599a2/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/bf60c36c57c1db6cffa3d2bd294599a2/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/ff1cd9b9566eeb830a35ee10a57a6533/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/ff1cd9b9566eeb830a35ee10a57a6533/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/309dc7f240d5b4190a05bac7da18e1fe/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/309dc7f240d5b4190a05bac7da18e1fe/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/cdd1acea6595c86f2e0809c03afdd530/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/cdd1acea6595c86f2e0809c03afdd530/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/18851dd38d2dbfb00023e5ac57603dca/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/18851dd38d2dbfb00023e5ac57603dca/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/45de00b1e545db778209b57c77355867/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/45de00b1e545db778209b57c77355867/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/6c177360d01426b6c51c1f712f3f3a62/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/6c177360d01426b6c51c1f712f3f3a62/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4a9a656bd8167eb54a0f0c75d8aa9da8/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4a9a656bd8167eb54a0f0c75d8aa9da8/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e80d5c92d369f8a2a3bb0b25e9ea0919/transformed/jetified-ui-test-manifest-1.6.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e80d5c92d369f8a2a3bb0b25e9ea0919/transformed/jetified-ui-test-manifest-1.6.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4e8b5e743144e0966391ec0ef87ccdf2/transformed/jetified-ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4e8b5e743144e0966391ec0ef87ccdf2/transformed/jetified-ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.9.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/79eb691136dde9a2b40ba4300044dff9/transformed/jetified-activity-compose-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/79eb691136dde9a2b40ba4300044dff9/transformed/jetified-activity-compose-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/5a64f0f28ea8331b7aa6dc29396d509c/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/5a64f0f28ea8331b7aa6dc29396d509c/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/efb3d43abe45f01f5305e9b136453f34/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/efb3d43abe45f01f5305e9b136453f34/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/fa9b9d3496fa2ca8d24b35e2ad71c4d3/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/fa9b9d3496fa2ca8d24b35e2ad71c4d3/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/c0adaad49eff6dbf8319a8e90f21b2cd/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/c0adaad49eff6dbf8319a8e90f21b2cd/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/593dada498f061d64294a0e879d2ea4b/transformed/lifecycle-livedata-core-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/593dada498f061d64294a0e879d2ea4b/transformed/lifecycle-livedata-core-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/f38a75cb91acdcbff26ad622841f12ee/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/f38a75cb91acdcbff26ad622841f12ee/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/0c46079a74a0e2337a1bdf593d813759/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/0c46079a74a0e2337a1bdf593d813759/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/166c87bcf77ed403d29a50f96cab0f08/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/166c87bcf77ed403d29a50f96cab0f08/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/f1c49fb878d2bd9fbd153621882b03f6/transformed/jetified-lifecycle-viewmodel-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/f1c49fb878d2bd9fbd153621882b03f6/transformed/jetified-lifecycle-viewmodel-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/c971b109e5802e3ddb224070def4b9d7/transformed/jetified-lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/c971b109e5802e3ddb224070def4b9d7/transformed/jetified-lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/471ab261e3dda042b11aa311bc43e542/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/471ab261e3dda042b11aa311bc43e542/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/61a8ac0acd7ed9003ff2920fbed1864a/transformed/jetified-lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/61a8ac0acd7ed9003ff2920fbed1864a/transformed/jetified-lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/6f5d3b4a3c2f3b4a84a2b1fe28a8859b/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/6f5d3b4a3c2f3b4a84a2b1fe28a8859b/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/55bba94f48df018518c3fba8072d8ea3/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/55bba94f48df018518c3fba8072d8ea3/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/6684740212abd8f4aa2e2bb1edc27391/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/6684740212abd8f4aa2e2bb1edc27391/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/52d7353cef30eac9fce782a220ba5299/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/52d7353cef30eac9fce782a220ba5299/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/dde33ab2b35c73f0f93a962c3897b52a/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/dde33ab2b35c73f0f93a962c3897b52a/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/397f9e976e7d8e1414f82fada3403d26/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/397f9e976e7d8e1414f82fada3403d26/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e91ceaeedc2af755ccb7ee3ff6f13af4/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e91ceaeedc2af755ccb7ee3ff6f13af4/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/dc29816dbfdd314e0c0d29c8e1506fa6/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/dc29816dbfdd314e0c0d29c8e1506fa6/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/3099ae341d5ad85977556910fb306462/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/3099ae341d5ad85977556910fb306462/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/5738e89a95df568366d59e0119d1c77f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/5738e89a95df568366d59e0119d1c77f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/567e60e221e28cf6cc271365febb7455/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/567e60e221e28cf6cc271365febb7455/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/0e25392850fbe85cfa0aa76a1f328f19/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/0e25392850fbe85cfa0aa76a1f328f19/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/evgenijkafanov/TemperatureMonitorCompose/app/src/main/AndroidManifest.xml
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e80d5c92d369f8a2a3bb0b25e9ea0919/transformed/jetified-ui-test-manifest-1.6.7/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e80d5c92d369f8a2a3bb0b25e9ea0919/transformed/jetified-ui-test-manifest-1.6.7/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/e80d5c92d369f8a2a3bb0b25e9ea0919/transformed/jetified-ui-test-manifest-1.6.7/AndroidManifest.xml:24:13-63
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4e8b5e743144e0966391ec0ef87ccdf2/transformed/jetified-ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4e8b5e743144e0966391ec0ef87ccdf2/transformed/jetified-ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.7] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/4e8b5e743144e0966391ec0ef87ccdf2/transformed/jetified-ui-tooling-release/AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/fa9b9d3496fa2ca8d24b35e2ad71c4d3/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/c0adaad49eff6dbf8319a8e90f21b2cd/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/c0adaad49eff6dbf8319a8e90f21b2cd/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/5738e89a95df568366d59e0119d1c77f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/5738e89a95df568366d59e0119d1c77f/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/fa9b9d3496fa2ca8d24b35e2ad71c4d3/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/fa9b9d3496fa2ca8d24b35e2ad71c4d3/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/fa9b9d3496fa2ca8d24b35e2ad71c4d3/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/fa9b9d3496fa2ca8d24b35e2ad71c4d3/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/fa9b9d3496fa2ca8d24b35e2ad71c4d3/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/fa9b9d3496fa2ca8d24b35e2ad71c4d3/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/fa9b9d3496fa2ca8d24b35e2ad71c4d3/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/c0adaad49eff6dbf8319a8e90f21b2cd/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/c0adaad49eff6dbf8319a8e90f21b2cd/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.4] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/c0adaad49eff6dbf8319a8e90f21b2cd/transformed/jetified-lifecycle-process-2.8.4/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.evgenijkafanov.temperaturemonitor.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.evgenijkafanov.temperaturemonitor.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/677dd28a2e38b2608678d8dfee974b35/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/evgenijkafanov/.gradle/caches/9.0-milestone-1/transforms/07b737ee7882edaa881245867c53d871/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
