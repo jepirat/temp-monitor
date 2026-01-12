@@ -16,7 +16,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import com.evgenijkafanov.temperaturemonitor.service.TemperatureService
-import com.evgenijkafanov.temperaturemonitor.ui.screen.MainScreen
+import com.evgenijkafanov.temperaturemonitor.ui.screen.AppScreen
 import com.evgenijkafanov.temperaturemonitor.ui.theme.TemperatureMonitorTheme
 
 class MainActivity : ComponentActivity() {
@@ -55,7 +55,7 @@ class MainActivity : ComponentActivity() {
             }
         }
 
-        MainScreen()
+        AppScreen()
     }
 }
 
