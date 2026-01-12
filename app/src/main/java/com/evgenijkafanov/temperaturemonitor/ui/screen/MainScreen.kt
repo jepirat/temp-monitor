@@ -105,6 +105,16 @@ fun MainScreen(viewModel: MainViewModel = androidx.lifecycle.viewmodel.compose.v
                 modifier = Modifier.fillMaxWidth()
             )
 
+            if (state.isSimulation) {
+                Text(
+                    text = "РЕЖИМ СИМУЛЯЦИИ",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = ColorPalette.Cyan,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth().padding(top = 4.dp)
+                )
+            }
+
             Spacer(modifier = Modifier.height(20.dp))
 
             Card(
@@ -195,7 +205,7 @@ fun MainScreen(viewModel: MainViewModel = androidx.lifecycle.viewmodel.compose.v
                 Button(
                     onClick = { viewModel.scanAndConnect() },
                     modifier = Modifier.fillMaxWidth(),
-                    enabled = !state.isScanning,
+                    enabled = !state.isScanning && !state.isSimulation,
                     colors = ButtonDefaults.buttonColors(containerColor = ColorPalette.Cyan)
                 ) {
                     Text(if (state.isScanning) "Поиск..." else "📱 Подключиться к HC-05", color = ColorPalette.White)
@@ -206,14 +216,16 @@ fun MainScreen(viewModel: MainViewModel = androidx.lifecycle.viewmodel.compose.v
                     modifier = Modifier.fillMaxWidth(),
                     colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFE74C3C))
                 ) {
-                    Text("❌ Отключиться", color = ColorPalette.White)
+                    Text(if(state.isSimulation) "❌ Остановить симуляцию" else "❌ Отключиться", color = ColorPalette.White)
                 }
             }
 
             Spacer(modifier = Modifier.height(8.dp))
 
             Text(
-                text = if (state.isConnected) "✅ Подключено" else "⚪ Не подключено",
+                text = if (state.isConnected) {
+                    if (state.isSimulation) "✅ Симуляция активна" else "✅ Подключено"
+                } else "⚪ Не подключено",
                 color = ColorPalette.TextSecondary,
                 modifier = Modifier.fillMaxWidth(),
                 textAlign = TextAlign.Center
